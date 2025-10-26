@@ -1,0 +1,31 @@
+body{
+
+    background-color: black;
+    color: white;
+}
+.right {
+    float: right;
+    margin-left:   50px;
+    margin-bottom: 50px;
+}
+.topic {
+    color: #5edff9;
+    ;
+    background-color: #8b5353;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.specs  {
+    color: #1e52ba;
+    background-color: #622766;
+    font-size: 40px;
+    font-weight: bold;
+}
+.point
+{
+    color: #1e52ba;
+    background-color: #8db96e;
+    font-size: 16px;
+    font-weight: bold;
+}
