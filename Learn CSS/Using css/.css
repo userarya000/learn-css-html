@@ -1,0 +1,36 @@
+div{
+    color: blue;
+    background-color: yellow;
+}
+#Rahul {
+    color: red;
+    background-color: green;
+}
+.Ram{
+    color: rgb(255, 234, 0);
+    background-color: lightblue;
+}
+span > p {
+    color: purple;
+    background-color: pink;
+}
+span p {
+    color: orange;
+    background-color: lightgreen;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+a :visited{
+    color: black;
+}
+a :link{
+    color: blue;
+}
+a:hover{
+    color: red;
+}
+a:active{
+    background-color: yellow;
+}
